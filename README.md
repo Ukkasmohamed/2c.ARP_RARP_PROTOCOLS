@@ -94,7 +94,8 @@ while True:
 
 ## OUPUT -RARP
 
-![Uploading image.png…]()
+<img width="1187" height="250" alt="image" src="https://github.com/user-attachments/assets/d22f9b5a-1cad-414f-940f-e1b8fbf0c08a" />
+
 
 
 ## RESULT
