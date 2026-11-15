@@ -54,7 +54,7 @@ while True:
 
 ## OUPUT - ARP
 
-<img width="1207" height="225" alt="image" src="https://github.com/user-attachments/assets/3f00fe60-6338-4f34-8177-0803d0127f0b" />
+<img width="1202" height="252" alt="image" src="https://github.com/user-attachments/assets/8a4af23b-a951-408e-9684-3c83172613c0" />
 
 ## PROGRAM - RARP
 
@@ -94,7 +94,8 @@ while True:
 
 ## OUPUT -RARP
 
-<img width="1197" height="246" alt="image" src="https://github.com/user-attachments/assets/2e3a61bc-959c-478a-9372-6f8778c0502b" />
+![Uploading image.png…]()
+
 
 ## RESULT
 Thus, the python program for simulating ARP protocols using TCP was successfully 
