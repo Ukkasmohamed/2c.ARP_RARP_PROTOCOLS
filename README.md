@@ -53,8 +53,7 @@ while True:
 ```
 
 ## OUPUT - ARP
-
-<img width="1202" height="252" alt="image" src="https://github.com/user-attachments/assets/8a4af23b-a951-408e-9684-3c83172613c0" />
+<img width="1022" height="941" alt="image" src="https://github.com/user-attachments/assets/1955d13a-8b04-4fe2-b8ab-20e218e00106" />
 
 ## PROGRAM - RARP
 
@@ -94,8 +93,7 @@ while True:
 
 ## OUPUT -RARP
 
-<img width="1187" height="250" alt="image" src="https://github.com/user-attachments/assets/d22f9b5a-1cad-414f-940f-e1b8fbf0c08a" />
-
+<img width="1037" height="983" alt="image" src="https://github.com/user-attachments/assets/34cc061e-e07b-4922-9374-652ae0937d7c" />
 
 
 ## RESULT
